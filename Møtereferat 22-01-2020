@@ -1,0 +1,75 @@
+Oppstartsmøte:
+
+• Drøft prosjektet og forsøk å trekke opp rammene beskrevet nedenfor.
+apper til ReMarkable
+
+Ideer:
+starter med kalkulator, helst ingeniør. 
+Lærer sender evt. epost med liste krav? 
+Tar selv utgangspunkt i to kalkulatorer hjemme - NTNU eksamenskalk og en grafing fra vgs
+Evt. lagre logg som dokument
+
+Sudoku, verktøy til notering i rute i tillegg til fylling. Kan evt ha notater skjules om rute fylt inn
+Sjakk, GNUsjakk interface?
+Nettleser
+Legge til vertkøy til native tegneapp - problem: kanskje ikke open source
+
+Annen student med samme oppgave: Ikke møtt enda. Diskutere hva vi evt. lager, student vil helst unngå samme oppgaver, men lærer sier blir ikke trekk for det
+
+Om tablet:
+originalt bare tegneapp og pdf viewer
+downloadable launcher og terminal
+eksisterende shell er visuelt messy
+lærer har en del lenker
+har noen ganger "dead pixels" om mye oppdateres
+As is må et program lukkes for å åpne nytt, må evt. lage ny launcher eller gui. Program er ikke tildelt subskjerm
+
+
+• Forklare eksterne oppgavestillere NTNU sine krav og forventninger til studentenes arbeid og
+innlevert dokumentasjon.
+
+Diskuterte timeliste, bruker CSV fil med start og slutt tid. Fire kategorier: Dokumentasjon, research, programming og meetings
+
+Timelister med kort rapport leveres 24t før hvert møte
+
+Poengtering av studentens ansvar var poengtert
+
+• Sett opp krav til dokumentasjon som beskrevet i de studiespesifikke retningslinjene,
+eksempler: forstudierapport, kravdokument, systemdokumentasjon, brukerhåndbok, drifts- /
+installasjons- beskrivelser
+
+presentasjon - holdes
+
+Hovedrapport
+Programmet - vedlegg
+kildekode - vedlegg
+kravspesifikasjon for hver enkeltapp - vedlegg
+
+Visjonsdokument/forstudie, grov kost/nytte, leveres tidlig for vurdering, og som vedlegg i rapport, lærer sender epost om krav til denne.
+Gannt-diagram - GNUmeric/excel/sheets? Kan oppdateres underveis, blir å ha versjonshistorikk, vedlegg
+Dokumentasjon - Instruksjoner, installasjon, bruk der nødvendig
+For kalkulator: Antar leser av dokumentasjon kjenner til en vanlig ingeniørkalkulator
+
+
+Møter:
+Annenhver uke, evt. innkalling til ekstra. vanligvis Mandag ca. 13, innkalling til møter
+Skriv prosjektnummer i subject i eposter
+
+Språk på rapport, dokumentasjon og kode: engelsk
+
+Opphavsrettigheter: MIT
+
+Hosting: 
+Kildekode: Github
+Dokumentasjon og rapport: Github wiki
+
+Navn: Software for ReMarkable Tablet?
+
+Oppdeling av oppgaver:
+Forstudie
+Kalkulator-app
+research
+Flere apper etter diskusjon
+Skriving av dokumentasjon og krav per app
+Skriving av rapport
+
